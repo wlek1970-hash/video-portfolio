@@ -1,0 +1,22 @@
+const reels = [
+  { id: "1O06poPwrCIwqjx3MUInQCm63AuWSOV_o", meta: "01 · 뷰티 후기형 숏폼 · 0:26", title: "고민 공감형 뷰티 숏폼", desc: "일상 장면과 짧은 자막으로 피부 고민을 자연스럽게 풀어낸 퍼포먼스 소재입니다." },
+  { id: "1KgoCcWM7sGOLXLOCy659fB7te-mCZ1Jf", meta: "02 · 화장품 이야기형 · 0:22", title: "일상 스토리 주름앰플", desc: "얼굴 클로즈업과 거울 셀피·생활 장면을 연결해 광고 거부감을 낮춘 후기형 광고입니다." },
+  { id: "1QPtfUoscJBbrUDzG_tWColsR7iKGnd0A", meta: "03 · 솔라노 뷰티 숏폼", title: "솔라노 비주얼 퍼포먼스", desc: "초반 3초 시선을 붙잡고 제품 소구점까지 매끄럽게 연결한 뷰티 숏폼입니다." },
+  { id: "1azZ9b1pG1xw9vpADEOsCKKhXcmrIYul0", meta: "04 · 안티에이징 비교형", title: "노안 vs 동안 대비형 소재", desc: "직관적인 대비 구도로 타깃의 고민을 즉시 자극하는 뷰티 퍼포먼스 영상입니다." },
+  { id: "1AkcMKqh4kI6ou3yf0lz6P3OpYJjYTAEs", meta: "05 · 주름앰플 V3", title: "주름앰플 고효율 V3 소재", desc: "핵심 소구점을 빠르게 압축해 전환 효율을 끌어올린 화장품 숏폼입니다." },
+  { id: "1_qUeTVLr-CygPyxId7jcw8YwGy4xQfGx", meta: "06 · 다이어트 숏폼", title: "다이어트 고민 공감 숏폼", desc: "체중관리 타깃의 실제 고민 포인트를 짚어 전환 효율을 높인 9:16 광고입니다." },
+  { id: "1BEf04J5_F42P7scIedwWp4LZ8TGB1OJI", meta: "07 · 다이어트 푸드", title: "키위율무 퍼포먼스 1편", desc: "원물 비주얼과 빠른 템포로 초반 이탈을 줄인 푸드 퍼포먼스 숏폼입니다." },
+  { id: "1A1YEA8A5ay4WSBY48uUfbyBVTBqHR_48", meta: "08 · 다이어트 푸드 A/B", title: "키위율무 A/B 변주 2편", desc: "동일 제품에 다른 후킹 포인트를 적용해 효율을 테스트한 변주 소재입니다." },
+  { id: "17xCY2eNMds_dqpt18ASIm9cT5rmHEhDb", meta: "09 · 일상 루틴형", title: "일상 루틴형 우유 소재", desc: "생활 밀착형 연출로 거부감 없이 제품 사용 장면을 각인시킨 소재입니다." },
+  { id: "1ejZrWJUskNO7_Tg0ZuoUoAlHHBBmlXlG", meta: "10 · 건기식 알파민씨", title: "알파민씨 퍼포먼스 1편", desc: "건강기능식품의 핵심 소구점을 빠른 컷 전환과 가독성 높은 자막으로 풀어냈습니다." },
+  { id: "1LCZ0M3fEwIacWJ1Gti1FQYDkql_vU2a4", meta: "11 · 건기식 알파민씨 2편", title: "알파민씨 시청유지형 2편", desc: "시청 유지율을 높이기 위해 컷 리듬과 자막 강조를 변주한 후속 소재입니다." },
+  { id: "1vsCL_Yd4AGHH_0QBciccTmPIAmd_-5b6", meta: "12 · 위너소재 골격", title: "실비에라 위너소재 골격", desc: "검증된 고효율 위너 포맷의 구조와 호흡을 그대로 이식해 제작한 소재입니다." },
+  { id: "1Frk4noEjflvM404SeR8KmirS2YK6m8oB", meta: "13 · 탈모 · 모발이식", title: "탈모·모발이식 문제제기형", desc: "기존 시술에 의문을 던지는 역설적 후킹으로 시청 유지율을 끌어올린 탈모 소재입니다." },
+  { id: "13V3EjRInvvS9eddFE568p3k7TfkUCJg0", meta: "14 · 허밍테라피 V2", title: "허밍테라피 독소·지방 케어", desc: "독소·지방 키워드를 시각적으로 강조해 정보 전달과 전환을 동시에 노린 소재입니다." },
+  { id: "1PIJKSRefRDLQqCL_RMRM1vtsraDGpTGx", meta: "15 · 버니아 헬스케어", title: "버니아 화자 전달형 숏폼", desc: "화자의 전달력과 리듬감 있는 자막으로 신뢰도를 높인 건기식 숏폼입니다." },
+  { id: "1XoQwGLge9wpMBvzzhf_-BPQz5exhooSG", meta: "16 · 금융·법률 타깃 광고", title: "개인회생·파산 타깃 호출형", desc: "핵심 타깃을 초반에 호출하고 아이콘·자막 강조를 결합해 상담 신청까지 연결했습니다." },
+  { id: "1JhDZgnsF_V05196Yn6qTHNO9DNpcJ9MJ", meta: "17 · 정보 비교형 롱폼 · 4:11", title: "개인회생·워크아웃 정보 비교 롱폼", desc: "복잡한 금융·법률 비교 내용을 도식과 요약 문구로 정리해 완주율을 높였습니다." },
+  { id: "1abXvy_4JgHqe0whQvgNZtobx1_ui8k4T", meta: "18 · 유튜브 롱폼 V2", title: "유튜브 정보 전달형 롱폼 콘텐츠", desc: "유튜브 썸네일 패키징과 16:9 호흡에 맞춰 기획·편집한 롱폼 작업물입니다." },
+  { id: "1-0VpjR_U_w40gCpnFvHJ0KlxGwG8643F", meta: "19 · 건기식 가로형 · 16:9", title: "건기식·헬스케어 가로형 콘텐츠", desc: "16:9 와이드 프레임에 맞춰 정보 전달력과 시각적 균형을 잡은 콘텐츠입니다." },
+  { id: "1znSpTuAfthtXJbQSRElULEFVl1ry84xl", meta: "20 · 토크·심리 가로형 · V2", title: "예진쌤 회피형 콘텐츠 V2", desc: "인물 토크와 핵심 자막·자료 화면을 리듬감 있게 구성해 몰입도를 끌어올린 가로형 영상입니다." }
+];
