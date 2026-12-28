@@ -70,7 +70,7 @@ if (typeof dialog.showModal === 'function') {
       frame.title = `${reel.title} 영상 플레이어`;
       frame.allow = 'autoplay; fullscreen';
       frame.allowFullscreen = true;
-      frame.src = `https://drive.google.com/file/d/${reel.id}/preview`;
+      frame.src = `https://drive.google.com/file/d/${reel.id}/preview?autoplay=1`;
       dialog.classList.toggle('portrait', Number(link.dataset.reel) < 16);
       playerFrame.replaceChildren(frame);
       dialog.showModal();
@@ -89,7 +89,7 @@ if (typeof dialog.showModal === 'function') {
 const picks = [
   [11, 'SHORT FORM', '실비에라 · 건기식 광고'],
   [1, 'SHORT FORM · 0:22', '일상 스토리 주름앰플'],
-  [16, 'LONG FORM · 4:11', '개인회생·워크아웃 정보 비교']
+  [16, 'LONG FORM · 1:17', '개인회생·워크아웃 정보 비교']
 ];
 const strip = document.querySelector('.strip');
 const screenLink = document.querySelector('.screen');

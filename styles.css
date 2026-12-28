@@ -106,7 +106,8 @@ nav a:hover,.text-link:hover,.ft-contact a:hover {color:var(--accent)}
 .works .w-title {letter-spacing:-.035em}
 .about em {font-style:normal;color:var(--accent)}
 .dc-stat span {display:block;font-size:1.6em;margin-top:10px}
-.contact .ft-contact {flex-direction:column;align-items:start;font:500 clamp(20px,2.5vw,38px) var(--display);letter-spacing:-.045em}
+.contact .ft-contact {flex-direction:column;align-items:start;gap:2px;font:500 clamp(15px,1.25vw,17px)/1.5 var(--display);letter-spacing:-.01em}
+.contact .ft-contact a {min-height:32px}
 @media(max-width:950px){
   .still {width:75%}
   .stage {gap:32px}
@@ -234,6 +235,8 @@ dialog::backdrop { background: rgba(9,14,13,.78); }
   html { scroll-padding-top: 18px; }
   .header-inner { min-height: 60px; }
   .about { grid-template-columns: 1fr; }
+  .contact .ft-contact {font-size:15px}
+  .contact .ft-contact a {min-height:44px}
 
 
 

@@ -15,7 +15,7 @@ const reels = [
   { id: "13V3EjRInvvS9eddFE568p3k7TfkUCJg0", meta: "14 · 허밍테라피 V2", title: "허밍테라피 독소·지방 케어", desc: "독소·지방 키워드를 시각적으로 강조해 정보 전달과 전환을 동시에 노린 소재입니다." },
   { id: "1PIJKSRefRDLQqCL_RMRM1vtsraDGpTGx", meta: "15 · 버니아 헬스케어", title: "버니아 화자 전달형 숏폼", desc: "화자의 전달력과 리듬감 있는 자막으로 신뢰도를 높인 건기식 숏폼입니다." },
   { id: "1XoQwGLge9wpMBvzzhf_-BPQz5exhooSG", meta: "16 · 금융·법률 타깃 광고", title: "개인회생·파산 타깃 호출형", desc: "핵심 타깃을 초반에 호출하고 아이콘·자막 강조를 결합해 상담 신청까지 연결했습니다." },
-  { id: "1JhDZgnsF_V05196Yn6qTHNO9DNpcJ9MJ", meta: "17 · 정보 비교형 롱폼 · 4:11", title: "개인회생·워크아웃 정보 비교 롱폼", desc: "복잡한 금융·법률 비교 내용을 도식과 요약 문구로 정리해 완주율을 높였습니다." },
+  { id: "1JhDZgnsF_V05196Yn6qTHNO9DNpcJ9MJ", meta: "17 · 정보 비교형 롱폼 · 1:17", title: "개인회생·워크아웃 정보 비교 롱폼", desc: "복잡한 금융·법률 비교 내용을 도식과 요약 문구로 정리해 완주율을 높였습니다." },
   { id: "1abXvy_4JgHqe0whQvgNZtobx1_ui8k4T", meta: "18 · 유튜브 롱폼 V2", title: "유튜브 정보 전달형 롱폼 콘텐츠", desc: "유튜브 썸네일 패키징과 16:9 호흡에 맞춰 기획·편집한 롱폼 작업물입니다." },
   { id: "1-0VpjR_U_w40gCpnFvHJ0KlxGwG8643F", meta: "19 · 건기식 가로형 · 16:9", title: "건기식·헬스케어 가로형 콘텐츠", desc: "16:9 와이드 프레임에 맞춰 정보 전달력과 시각적 균형을 잡은 콘텐츠입니다." },
   { id: "1znSpTuAfthtXJbQSRElULEFVl1ry84xl", meta: "20 · 토크·심리 가로형 · V2", title: "예진쌤 회피형 콘텐츠 V2", desc: "인물 토크와 핵심 자막·자료 화면을 리듬감 있게 구성해 몰입도를 끌어올린 가로형 영상입니다." }
